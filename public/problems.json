@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "Customer unable to login with correct credentials.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-26"
+  },
+  {
+    "id": 2,
+    "title": "Payment not processed",
+    "description": "Payment failed but amount deducted from account.",
+    "customer": "Jane Smith",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-25"
+  },
+  {
+    "id": 3,
+    "title": "App crashing on launch",
+    "description": "The mobile app crashes immediately after opening.",
+    "customer": "Alice Johnson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": 4,
+    "title": "Request for refund",
+    "description": "Customer requesting refund for wrong product delivered.",
+    "customer": "Bob Williams",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": 5,
+    "title": "Feature request",
+    "description": "Customer requests dark mode in the app.",
+    "customer": "Charlie Brown",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": 6,
+    "title": "Order delayed",
+    "description": "Customer order not delivered on expected date.",
+    "customer": "Diana Prince",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-21"
+  },
+  {
+    "id": 7,
+    "title": "Account locked",
+    "description": "Customer account locked after multiple login attempts.",
+    "customer": "Ethan Hunt",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-20"
+  },
+  {
+    "id": 8,
+    "title": "Incorrect invoice",
+    "description": "Invoice generated with wrong amount.",
+    "customer": "Fiona Gallagher",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-19"
+  },
+  {
+    "id": 9,
+    "title": "Subscription cancellation",
+    "description": "Customer wants to cancel subscription immediately.",
+    "customer": "George Michael",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-18"
+  },
+  {
+    "id": 10,
+    "title": "Bug in checkout page",
+    "description": "Checkout page not calculating total correctly.",
+    "customer": "Hannah Baker",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-17"
+  },
+  {
+    "id": 11,
+    "title": "Refund delay",
+    "description": "Refund not credited to account after 7 days.",
+    "customer": "Ian Somerhalder",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-16"
+  },
+  {
+    "id": 12,
+    "title": "App feature not working",
+    "description": "Search feature not returning correct results.",
+    "customer": "Julia Roberts",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-15"
+  }
+]
